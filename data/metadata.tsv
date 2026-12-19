@@ -1,0 +1,778 @@
+SampleID	Source	Farm	Cycle	Time	Genetic	Fattening_type	Age
+K13-1	Cloaca_swab	F12	C1	T3	LB_Plus	Laying type	27
+K13-2	Cloaca_swab	F12	C1	T3	LB_Plus	Laying type	27
+K13-3	Cloaca_swab	F12	C1	T3	LB_Plus	Laying type	27
+K13-4	Cloaca_swab	F12	C1	T3	LB_Plus	Laying type	27
+K13-5	Cloaca_swab	F12	C1	T3	LB_Plus	Laying type	27
+K14-1	Cloaca_swab	F3	C1	T3	Hubbard_JA757	Broiler	30
+K14-2	Cloaca_swab	F3	C1	T3	Hubbard_JA757	Broiler	30
+K14-3	Cloaca_swab	F3	C1	T3	Hubbard_JA757	Broiler	30
+K14-4	Cloaca_swab	F3	C1	T3	Hubbard_JA757	Broiler	30
+K14-5	Cloaca_swab	F3	C1	T3	Hubbard_JA757	Broiler	30
+K15-1	Cloaca_swab	F10	C1	T4	Hubbard_JA757	Broiler	64
+K15-2	Cloaca_swab	F10	C1	T4	Hubbard_JA757	Broiler	64
+K15-3	Cloaca_swab	F10	C1	T4	Hubbard_JA757	Broiler	64
+K15-4	Cloaca_swab	F10	C1	T4	Hubbard_JA757	Broiler	64
+K15-5	Cloaca_swab	F10	C1	T4	Hubbard_JA757	Broiler	64
+K16-1	Cloaca_swab	F4	C1	T4	OETZ_CC	Dual-purpose	67
+K16-2	Cloaca_swab	F4	C1	T4	OETZ_CC	Dual-purpose	67
+K16-3	Cloaca_swab	F4	C1	T4	OETZ_CC	Dual-purpose	67
+K16-4	Cloaca_swab	F4	C1	T4	OETZ_CC	Dual-purpose	67
+K16-5	Cloaca_swab	F4	C1	T4	OETZ_CC	Dual-purpose	67
+K17-1	Cloaca_swab	F10	C1	T5	Hubbard_JA757	Broiler	79
+K17-2	Cloaca_swab	F10	C1	T5	Hubbard_JA757	Broiler	79
+K17-3	Cloaca_swab	F10	C1	T5	Hubbard_JA757	Broiler	79
+K17-4	Cloaca_swab	F10	C1	T5	Hubbard_JA757	Broiler	79
+K17-5	Cloaca_swab	F10	C1	T5	Hubbard_JA757	Broiler	79
+K18-1	Cloaca_swab	F1	C1	T4	Hubbard_JA757	Broiler	68
+K18-2	Cloaca_swab	F1	C1	T4	Hubbard_JA757	Broiler	68
+K18-3	Cloaca_swab	F1	C1	T4	Hubbard_JA757	Broiler	68
+K18-4	Cloaca_swab	F1	C1	T4	Hubbard_JA757	Broiler	68
+K18-5	Cloaca_swab	F1	C1	T4	Hubbard_JA757	Broiler	68
+K20-1	Cloaca_swab	F6	C1	T4	OETZ_CC	Dual-purpose	78
+K20-2	Cloaca_swab	F6	C1	T4	OETZ_CC	Dual-purpose	78
+K20-3	Cloaca_swab	F6	C1	T4	OETZ_CC	Dual-purpose	78
+K20-4	Cloaca_swab	F6	C1	T4	OETZ_CC	Dual-purpose	78
+K20-5	Cloaca_swab	F6	C1	T4	OETZ_CC	Dual-purpose	78
+K21-1	Cloaca_swab	F11	C1	T4	LB_Plus	Laying type	91
+K21-2	Cloaca_swab	F11	C1	T4	LB_Plus	Laying type	91
+K21-3	Cloaca_swab	F11	C1	T4	LB_Plus	Laying type	91
+K21-4	Cloaca_swab	F11	C1	T4	LB_Plus	Laying type	91
+K21-5	Cloaca_swab	F11	C1	T4	LB_Plus	Laying type	91
+K23-1	Cloaca_swab	F1	C1	T5	Hubbard_JA757	Broiler	85
+K23-2	Cloaca_swab	F1	C1	T5	Hubbard_JA757	Broiler	85
+K23-3	Cloaca_swab	F1	C1	T5	Hubbard_JA757	Broiler	85
+K23-4	Cloaca_swab	F1	C1	T5	Hubbard_JA757	Broiler	85
+K23-5	Cloaca_swab	F1	C1	T5	Hubbard_JA757	Broiler	85
+K24-1	Cloaca_swab	F3	C1	T4	Hubbard_JA757	Broiler	63
+K24-2	Cloaca_swab	F3	C1	T4	Hubbard_JA757	Broiler	63
+K24-3	Cloaca_swab	F3	C1	T4	Hubbard_JA757	Broiler	63
+K24-4	Cloaca_swab	F3	C1	T4	Hubbard_JA757	Broiler	63
+K24-5	Cloaca_swab	F3	C1	T4	Hubbard_JA757	Broiler	63
+K25-1	Cloaca_swab	F13	C1	T2	LB_Plus	Laying type	15
+K25-2	Cloaca_swab	F13	C1	T2	LB_Plus	Laying type	15
+K25-3	Cloaca_swab	F13	C1	T2	LB_Plus	Laying type	15
+K25-4	Cloaca_swab	F13	C1	T2	LB_Plus	Laying type	15
+K25-5	Cloaca_swab	F13	C1	T2	LB_Plus	Laying type	15
+K27-1	Cloaca_swab	F11	C1	T5	LB_Plus	Laying type	104
+K27-2	Cloaca_swab	F11	C1	T5	LB_Plus	Laying type	104
+K27-3	Cloaca_swab	F11	C1	T5	LB_Plus	Laying type	104
+K27-4	Cloaca_swab	F11	C1	T5	LB_Plus	Laying type	104
+K27-5	Cloaca_swab	F11	C1	T5	LB_Plus	Laying type	104
+K28-1	Cloaca_swab	F12	C1	T4	LB_Plus	Laying type	58
+K28-2	Cloaca_swab	F12	C1	T4	LB_Plus	Laying type	58
+K28-3	Cloaca_swab	F12	C1	T4	LB_Plus	Laying type	58
+K28-4	Cloaca_swab	F12	C1	T4	LB_Plus	Laying type	58
+K28-5	Cloaca_swab	F12	C1	T4	LB_Plus	Laying type	58
+K30-1	Cloaca_swab	F3	C1	T5	Hubbard_JA757	Broiler	77
+K30-2	Cloaca_swab	F3	C1	T5	Hubbard_JA757	Broiler	77
+K30-3	Cloaca_swab	F3	C1	T5	Hubbard_JA757	Broiler	77
+K30-4	Cloaca_swab	F3	C1	T5	Hubbard_JA757	Broiler	77
+K30-5	Cloaca_swab	F3	C1	T5	Hubbard_JA757	Broiler	77
+K31-1	Cloaca_swab	F2	C1	T2	Hubbard_JA87_CY	Broiler	15
+K31-2	Cloaca_swab	F2	C1	T2	Hubbard_JA87_CY	Broiler	15
+K31-3	Cloaca_swab	F2	C1	T2	Hubbard_JA87_CY	Broiler	15
+K31-4	Cloaca_swab	F2	C1	T2	Hubbard_JA87_CY	Broiler	15
+K31-5	Cloaca_swab	F2	C1	T2	Hubbard_JA87_CY	Broiler	15
+K32-1	Cloaca_swab	F13	C1	T3	LB_Plus	Laying type	33
+K32-2	Cloaca_swab	F13	C1	T3	LB_Plus	Laying type	33
+K32-3	Cloaca_swab	F13	C1	T3	LB_Plus	Laying type	33
+K32-4	Cloaca_swab	F13	C1	T3	LB_Plus	Laying type	33
+K32-5	Cloaca_swab	F13	C1	T3	LB_Plus	Laying type	33
+K33-1	Cloaca_swab	F6	C1	T5	OETZ_CC	Dual-purpose	109
+K33-2	Cloaca_swab	F6	C1	T5	OETZ_CC	Dual-purpose	109
+K33-3	Cloaca_swab	F6	C1	T5	OETZ_CC	Dual-purpose	109
+K33-4	Cloaca_swab	F6	C1	T5	OETZ_CC	Dual-purpose	109
+K33-5	Cloaca_swab	F6	C1	T5	OETZ_CC	Dual-purpose	109
+K34-1	Cloaca_swab	F10	C2	T2	Hubbard_JA757/CY57	Broiler	10
+K34-2	Cloaca_swab	F10	C2	T2	Hubbard_JA757/CY57	Broiler	10
+K34-3	Cloaca_swab	F10	C2	T2	Hubbard_JA757/CY57	Broiler	10
+K34-4	Cloaca_swab	F10	C2	T2	Hubbard_JA757/CY57	Broiler	10
+K34-5	Cloaca_swab	F10	C2	T2	Hubbard_JA757/CY57	Broiler	10
+K36-1	Cloaca_swab	F2	C1	T3	Hubbard_JA87_CY	Broiler	28
+K36-2	Cloaca_swab	F2	C1	T3	Hubbard_JA87_CY	Broiler	28
+K36-3	Cloaca_swab	F2	C1	T3	Hubbard_JA87_CY	Broiler	28
+K36-4	Cloaca_swab	F2	C1	T3	Hubbard_JA87_CY	Broiler	28
+K36-5	Cloaca_swab	F2	C1	T3	Hubbard_JA87_CY	Broiler	28
+K37-1	Cloaca_swab	F4	C1	T5	OETZ_CC	Dual-purpose	119
+K37-2	Cloaca_swab	F4	C1	T5	OETZ_CC	Dual-purpose	119
+K37-3	Cloaca_swab	F4	C1	T5	OETZ_CC	Dual-purpose	119
+K37-4	Cloaca_swab	F4	C1	T5	OETZ_CC	Dual-purpose	119
+K37-5	Cloaca_swab	F4	C1	T5	OETZ_CC	Dual-purpose	119
+K38-1	Cloaca_swab	F3	C2	T2	Hubbard_JA757	Broiler	13
+K38-2	Cloaca_swab	F3	C2	T2	Hubbard_JA757	Broiler	13
+K38-3	Cloaca_swab	F3	C2	T2	Hubbard_JA757	Broiler	13
+K38-4	Cloaca_swab	F3	C2	T2	Hubbard_JA757	Broiler	13
+K38-5	Cloaca_swab	F3	C2	T2	Hubbard_JA757	Broiler	13
+K39-1	Cloaca_swab	F12	C1	T5	LB_Plus	Laying type	83
+K39-2	Cloaca_swab	F12	C1	T5	LB_Plus	Laying type	83
+K39-3	Cloaca_swab	F12	C1	T5	LB_Plus	Laying type	83
+K39-4	Cloaca_swab	F12	C1	T5	LB_Plus	Laying type	83
+K39-5	Cloaca_swab	F12	C1	T5	LB_Plus	Laying type	83
+K40-1	Cloaca_swab	F1	C2	T2	Hubbard_JA757	Broiler	10
+K40-2	Cloaca_swab	F1	C2	T2	Hubbard_JA757	Broiler	10
+K40-3	Cloaca_swab	F1	C2	T2	Hubbard_JA757	Broiler	10
+K40-4	Cloaca_swab	F1	C2	T2	Hubbard_JA757	Broiler	10
+K40-5	Cloaca_swab	F1	C2	T2	Hubbard_JA757	Broiler	10
+K41-1	Cloaca_swab	F10	C2	T3	Hubbard_JA757/CY57	Broiler	31
+K41-2	Cloaca_swab	F10	C2	T3	Hubbard_JA757/CY57	Broiler	31
+K41-3	Cloaca_swab	F10	C2	T3	Hubbard_JA757/CY57	Broiler	31
+K41-4	Cloaca_swab	F10	C2	T3	Hubbard_JA757/CY57	Broiler	31
+K41-5	Cloaca_swab	F10	C2	T3	Hubbard_JA757/CY57	Broiler	31
+K42-1	Cloaca_swab	F11	C2	T2	LB_Plus	Laying type	12
+K42-2	Cloaca_swab	F11	C2	T2	LB_Plus	Laying type	12
+K42-3	Cloaca_swab	F11	C2	T2	LB_Plus	Laying type	12
+K42-4	Cloaca_swab	F11	C2	T2	LB_Plus	Laying type	12
+K42-5	Cloaca_swab	F11	C2	T2	LB_Plus	Laying type	12
+K43-1	Cloaca_swab	F2	C1	T4	Hubbard_JA87_CY	Broiler	48
+K43-2	Cloaca_swab	F2	C1	T4	Hubbard_JA87_CY	Broiler	48
+K43-3	Cloaca_swab	F2	C1	T4	Hubbard_JA87_CY	Broiler	48
+K43-4	Cloaca_swab	F2	C1	T4	Hubbard_JA87_CY	Broiler	48
+K43-5	Cloaca_swab	F2	C1	T4	Hubbard_JA87_CY	Broiler	48
+K45-1	Cloaca_swab	F4	C2	T2	OETZ_CC	Dual-purpose	15
+K45-2	Cloaca_swab	F4	C2	T2	OETZ_CC	Dual-purpose	15
+K45-3	Cloaca_swab	F4	C2	T2	OETZ_CC	Dual-purpose	15
+K45-4	Cloaca_swab	F4	C2	T2	OETZ_CC	Dual-purpose	15
+K45-5	Cloaca_swab	F4	C2	T2	OETZ_CC	Dual-purpose	15
+K46-1	Cloaca_swab	F3	C2	T3	Hubbard_JA757	Broiler	34
+K46-2	Cloaca_swab	F3	C2	T3	Hubbard_JA757	Broiler	34
+K46-3	Cloaca_swab	F3	C2	T3	Hubbard_JA757	Broiler	34
+K46-4	Cloaca_swab	F3	C2	T3	Hubbard_JA757	Broiler	34
+K46-5	Cloaca_swab	F3	C2	T3	Hubbard_JA757	Broiler	34
+K47-1	Cloaca_swab	F1	C2	T3	Hubbard_JA757	Broiler	31
+K47-2	Cloaca_swab	F1	C2	T3	Hubbard_JA757	Broiler	31
+K47-3	Cloaca_swab	F1	C2	T3	Hubbard_JA757	Broiler	31
+K47-4	Cloaca_swab	F1	C2	T3	Hubbard_JA757	Broiler	31
+K47-5	Cloaca_swab	F1	C2	T3	Hubbard_JA757	Broiler	31
+K48-1	Cloaca_swab	F13	C1	T4	LB_Plus	Laying type	71
+K48-2	Cloaca_swab	F13	C1	T4	LB_Plus	Laying type	71
+K48-3	Cloaca_swab	F13	C1	T4	LB_Plus	Laying type	71
+K48-4	Cloaca_swab	F13	C1	T4	LB_Plus	Laying type	71
+K48-5	Cloaca_swab	F13	C1	T4	LB_Plus	Laying type	71
+K49-1	Cloaca_swab	F2	C1	T5	Hubbard_JA87_CY	Broiler	61
+K49-2	Cloaca_swab	F2	C1	T5	Hubbard_JA87_CY	Broiler	61
+K49-3	Cloaca_swab	F2	C1	T5	Hubbard_JA87_CY	Broiler	61
+K49-4	Cloaca_swab	F2	C1	T5	Hubbard_JA87_CY	Broiler	61
+K49-5	Cloaca_swab	F2	C1	T5	Hubbard_JA87_CY	Broiler	61
+K50-1	Cloaca_swab	F11	C2	T3	LB_Plus	Laying type	28
+K50-2	Cloaca_swab	F11	C2	T3	LB_Plus	Laying type	28
+K50-3	Cloaca_swab	F11	C2	T3	LB_Plus	Laying type	28
+K50-4	Cloaca_swab	F11	C2	T3	LB_Plus	Laying type	28
+K50-5	Cloaca_swab	F11	C2	T3	LB_Plus	Laying type	28
+K51-1	Cloaca_swab	F4	C2	T3	OETZ_CC	Dual-purpose	28
+K51-2	Cloaca_swab	F4	C2	T3	OETZ_CC	Dual-purpose	28
+K51-3	Cloaca_swab	F4	C2	T3	OETZ_CC	Dual-purpose	28
+K51-4	Cloaca_swab	F4	C2	T3	OETZ_CC	Dual-purpose	28
+K51-5	Cloaca_swab	F4	C2	T3	OETZ_CC	Dual-purpose	28
+K52-1	Cloaca_swab	F3	C2	T4	Hubbard_JA757	Broiler	51
+K52-2	Cloaca_swab	F3	C2	T4	Hubbard_JA757	Broiler	51
+K52-3	Cloaca_swab	F3	C2	T4	Hubbard_JA757	Broiler	51
+K52-4	Cloaca_swab	F3	C2	T4	Hubbard_JA757	Broiler	51
+K52-5	Cloaca_swab	F3	C2	T4	Hubbard_JA757	Broiler	51
+K53-1	Cloaca_swab	F6	C2	T2	OETZ_CC	Dual-purpose	11
+K53-2	Cloaca_swab	F6	C2	T2	OETZ_CC	Dual-purpose	11
+K53-3	Cloaca_swab	F6	C2	T2	OETZ_CC	Dual-purpose	11
+K53-4	Cloaca_swab	F6	C2	T2	OETZ_CC	Dual-purpose	11
+K53-5	Cloaca_swab	F6	C2	T2	OETZ_CC	Dual-purpose	11
+K54-1	Cloaca_swab	F13	C2	T2	LB_Plus	Laying type	17
+K54-2	Cloaca_swab	F13	C2	T2	LB_Plus	Laying type	17
+K54-3	Cloaca_swab	F13	C2	T2	LB_Plus	Laying type	17
+K54-4	Cloaca_swab	F13	C2	T2	LB_Plus	Laying type	17
+K54-5	Cloaca_swab	F13	C2	T2	LB_Plus	Laying type	17
+K55-1	Cloaca_swab	F10	C2	T4	Hubbard_JA757/CY57	Broiler	63
+K55-2	Cloaca_swab	F10	C2	T4	Hubbard_JA757/CY57	Broiler	63
+K55-3	Cloaca_swab	F10	C2	T4	Hubbard_JA757/CY57	Broiler	63
+K55-4	Cloaca_swab	F10	C2	T4	Hubbard_JA757/CY57	Broiler	63
+K55-5	Cloaca_swab	F10	C2	T4	Hubbard_JA757/CY57	Broiler	63
+K57-1	Cloaca_swab	F1	C2	T4	Hubbard_JA757	Broiler	60
+K57-2	Cloaca_swab	F1	C2	T4	Hubbard_JA757	Broiler	60
+K57-3	Cloaca_swab	F1	C2	T4	Hubbard_JA757	Broiler	60
+K57-4	Cloaca_swab	F1	C2	T4	Hubbard_JA757	Broiler	60
+K57-5	Cloaca_swab	F1	C2	T4	Hubbard_JA757	Broiler	60
+K58-1	Cloaca_swab	F10	C2	T5	Hubbard_JA757/CY57	Broiler	80
+K58-2	Cloaca_swab	F10	C2	T5	Hubbard_JA757/CY57	Broiler	80
+K58-3	Cloaca_swab	F10	C2	T5	Hubbard_JA757/CY57	Broiler	80
+K58-4	Cloaca_swab	F10	C2	T5	Hubbard_JA757/CY57	Broiler	80
+K58-5	Cloaca_swab	F10	C2	T5	Hubbard_JA757/CY57	Broiler	80
+K59-1	Cloaca_swab	F4	C2	T4	OETZ_CC	Dual-purpose	61
+K59-2	Cloaca_swab	F4	C2	T4	OETZ_CC	Dual-purpose	61
+K59-3	Cloaca_swab	F4	C2	T4	OETZ_CC	Dual-purpose	61
+K59-4	Cloaca_swab	F4	C2	T4	OETZ_CC	Dual-purpose	61
+K59-5	Cloaca_swab	F4	C2	T4	OETZ_CC	Dual-purpose	61
+K60-1	Cloaca_swab	F13	C1	T5	LB_Plus	Laying type	112
+K60-2	Cloaca_swab	F13	C1	T5	LB_Plus	Laying type	112
+K60-3	Cloaca_swab	F13	C1	T5	LB_Plus	Laying type	112
+K60-4	Cloaca_swab	F13	C1	T5	LB_Plus	Laying type	112
+K60-5	Cloaca_swab	F13	C1	T5	LB_Plus	Laying type	112
+K61-1	Cloaca_swab	F13	C2	T3	LB_Plus	Laying type	28
+K61-2	Cloaca_swab	F13	C2	T3	LB_Plus	Laying type	28
+K61-3	Cloaca_swab	F13	C2	T3	LB_Plus	Laying type	28
+K61-4	Cloaca_swab	F13	C2	T3	LB_Plus	Laying type	28
+K61-5	Cloaca_swab	F13	C2	T3	LB_Plus	Laying type	28
+M12	Meconium	F3	C1	T1	Hubbard_JA757	Broiler	1
+M14	Meconium	F12	C1	T1	LB_Plus	Laying type	1
+M18	Meconium	F13	C1	T1	LB_Plus	Laying type	1
+M20	Meconium	F1	C2	T1	Hubbard_JA757	Broiler	1
+M22	Meconium	F2	C1	T1	Hubbard_JA87_CY	Broiler	1
+M24	Meconium	F10	C2	T1	Hubbard_JA757/CY57	Broiler	1
+M28	Meconium	F3	C2	T1	Hubbard_JA757	Broiler	1
+M30	Meconium	F11	C2	T1	LB_Plus	Laying type	1
+M32	Meconium	F4	C2	T1	OETZ_CC	Dual-purpose	1
+M34	Meconium	F6	C2	T1	OETZ_CC	Dual-purpose	1
+M36	Meconium	F2	C2	T1	Hubbard_JA757	Broiler	0
+M38	Meconium	F13	C2	T1	LB_Plus	Laying type	1
+K1-1	Cloaca_swab	F10	C1	T2	Hubbard_JA757	Broiler	10
+K1-2	Cloaca_swab	F10	C1	T2	Hubbard_JA757	Broiler	10
+K1-3	Cloaca_swab	F10	C1	T2	Hubbard_JA757	Broiler	10
+K1-4	Cloaca_swab	F10	C1	T2	Hubbard_JA757	Broiler	10
+K1-5	Cloaca_swab	F10	C1	T2	Hubbard_JA757	Broiler	10
+K10-1	Cloaca_swab	F6	C1	T3	OETZ_CC	Dual-purpose	36
+K10-2	Cloaca_swab	F6	C1	T3	OETZ_CC	Dual-purpose	36
+K10-3	Cloaca_swab	F6	C1	T3	OETZ_CC	Dual-purpose	36
+K10-4	Cloaca_swab	F6	C1	T3	OETZ_CC	Dual-purpose	36
+K10-5	Cloaca_swab	F6	C1	T3	OETZ_CC	Dual-purpose	36
+K11-1	Cloaca_swab	F3	C1	T2	Hubbard_JA757	Broiler	13
+K11-2	Cloaca_swab	F3	C1	T2	Hubbard_JA757	Broiler	13
+K11-3	Cloaca_swab	F3	C1	T2	Hubbard_JA757	Broiler	13
+K11-4	Cloaca_swab	F3	C1	T2	Hubbard_JA757	Broiler	13
+K11-5	Cloaca_swab	F3	C1	T2	Hubbard_JA757	Broiler	13
+K12-1	Cloaca_swab	F12	C1	T2	LB_Plus	Laying type	13
+K12-2	Cloaca_swab	F12	C1	T2	LB_Plus	Laying type	13
+K12-3	Cloaca_swab	F12	C1	T2	LB_Plus	Laying type	13
+K12-4	Cloaca_swab	F12	C1	T2	LB_Plus	Laying type	13
+K12-5	Cloaca_swab	F12	C1	T2	LB_Plus	Laying type	13
+K2-1	Cloaca_swab	F11	C1	T2	LB_Plus	Laying type	13
+K2-2	Cloaca_swab	F11	C1	T2	LB_Plus	Laying type	13
+K2-3	Cloaca_swab	F11	C1	T2	LB_Plus	Laying type	13
+K2-4	Cloaca_swab	F11	C1	T2	LB_Plus	Laying type	13
+K2-5	Cloaca_swab	F11	C1	T2	LB_Plus	Laying type	13
+K3-1	Cloaca_swab	F4	C1	T2	OETZ_CC	Dual-purpose	11
+K3-2	Cloaca_swab	F4	C1	T2	OETZ_CC	Dual-purpose	11
+K3-3	Cloaca_swab	F4	C1	T2	OETZ_CC	Dual-purpose	11
+K3-4	Cloaca_swab	F4	C1	T2	OETZ_CC	Dual-purpose	11
+K3-5	Cloaca_swab	F4	C1	T2	OETZ_CC	Dual-purpose	11
+K4-1	Cloaca_swab	F6	C1	T2	OETZ_CC	Dual-purpose	12
+K4-2	Cloaca_swab	F6	C1	T2	OETZ_CC	Dual-purpose	12
+K4-3	Cloaca_swab	F6	C1	T2	OETZ_CC	Dual-purpose	12
+K4-4	Cloaca_swab	F6	C1	T2	OETZ_CC	Dual-purpose	12
+K4-5	Cloaca_swab	F6	C1	T2	OETZ_CC	Dual-purpose	12
+K5-1	Cloaca_swab	F1	C1	T2	Hubbard_JA757	Broiler	12
+K5-2	Cloaca_swab	F1	C1	T2	Hubbard_JA757	Broiler	12
+K5-3	Cloaca_swab	F1	C1	T2	Hubbard_JA757	Broiler	12
+K5-4	Cloaca_swab	F1	C1	T2	Hubbard_JA757	Broiler	12
+K5-5	Cloaca_swab	F1	C1	T2	Hubbard_JA757	Broiler	12
+K6-1	Cloaca_swab	F10	C1	T3	Hubbard_JA757	Broiler	31
+K6-2	Cloaca_swab	F10	C1	T3	Hubbard_JA757	Broiler	31
+K6-3	Cloaca_swab	F10	C1	T3	Hubbard_JA757	Broiler	31
+K6-4	Cloaca_swab	F10	C1	T3	Hubbard_JA757	Broiler	31
+K6-5	Cloaca_swab	F10	C1	T3	Hubbard_JA757	Broiler	31
+K7-1	Cloaca_swab	F11	C1	T3	LB_Plus	Laying type	35
+K7-2	Cloaca_swab	F11	C1	T3	LB_Plus	Laying type	35
+K7-3	Cloaca_swab	F11	C1	T3	LB_Plus	Laying type	35
+K7-4	Cloaca_swab	F11	C1	T3	LB_Plus	Laying type	35
+K7-5	Cloaca_swab	F11	C1	T3	LB_Plus	Laying type	35
+K8-1	Cloaca_swab	F4	C1	T3	OETZ_CC	Dual-purpose	33
+K8-2	Cloaca_swab	F4	C1	T3	OETZ_CC	Dual-purpose	33
+K8-3	Cloaca_swab	F4	C1	T3	OETZ_CC	Dual-purpose	33
+K8-4	Cloaca_swab	F4	C1	T3	OETZ_CC	Dual-purpose	33
+K8-5	Cloaca_swab	F4	C1	T3	OETZ_CC	Dual-purpose	33
+K9-1	Cloaca_swab	F1	C1	T3	Hubbard_JA757	Broiler	32
+K9-2	Cloaca_swab	F1	C1	T3	Hubbard_JA757	Broiler	32
+K9-3	Cloaca_swab	F1	C1	T3	Hubbard_JA757	Broiler	32
+K9-4	Cloaca_swab	F1	C1	T3	Hubbard_JA757	Broiler	32
+K9-5	Cloaca_swab	F1	C1	T3	Hubbard_JA757	Broiler	32
+M10	Meconium	F1	C1	T1	Hubbard_JA757	Broiler	1
+M2	Meconium	F10	C1	T1	Hubbard_JA757	Broiler	1
+M4	Meconium	F11	C1	T1	LB_Plus	Laying type	1
+M6	Meconium	F4	C1	T1	OETZ_CC	Dual-purpose	1
+M7	Meconium	F6	C1	T1	OETZ_CC	Dual-purpose	1
+K100-1	Cloaca_swab	F3	C3	T5	Hubbard_JA757	Broiler	86
+K100-2	Cloaca_swab	F3	C3	T5	Hubbard_JA757	Broiler	86
+K100-3	Cloaca_swab	F3	C3	T5	Hubbard_JA757	Broiler	86
+K100-4	Cloaca_swab	F3	C3	T5	Hubbard_JA757	Broiler	86
+K100-5	Cloaca_swab	F3	C3	T5	Hubbard_JA757	Broiler	86
+K101-1	Cloaca_swab	F5	C2	T4	LB_Plus	Laying type	77
+K101-2	Cloaca_swab	F5	C2	T4	LB_Plus	Laying type	77
+K101-3	Cloaca_swab	F5	C2	T4	LB_Plus	Laying type	77
+K101-4	Cloaca_swab	F5	C2	T4	LB_Plus	Laying type	77
+K101-5	Cloaca_swab	F5	C2	T4	LB_Plus	Laying type	77
+K102-1	Cloaca_swab	F1	C3	T4	Hubbard_JA757	Broiler	73
+K102-2	Cloaca_swab	F1	C3	T4	Hubbard_JA757	Broiler	73
+K102-3	Cloaca_swab	F1	C3	T4	Hubbard_JA757	Broiler	73
+K102-4	Cloaca_swab	F1	C3	T4	Hubbard_JA757	Broiler	73
+K102-5	Cloaca_swab	F1	C3	T4	Hubbard_JA757	Broiler	73
+K103-1	Cloaca_swab	F12	C2	T5	LB_Plus	Laying type	78
+K103-2	Cloaca_swab	F12	C2	T5	LB_Plus	Laying type	78
+K103-3	Cloaca_swab	F12	C2	T5	LB_Plus	Laying type	78
+K103-4	Cloaca_swab	F12	C2	T5	LB_Plus	Laying type	78
+K103-5	Cloaca_swab	F12	C2	T5	LB_Plus	Laying type	78
+K104-1	Cloaca_swab	F5	C2	T5	LB_Plus	Laying type	99
+K104-2	Cloaca_swab	F5	C2	T5	LB_Plus	Laying type	99
+K104-3	Cloaca_swab	F5	C2	T5	LB_Plus	Laying type	99
+K104-4	Cloaca_swab	F5	C2	T5	LB_Plus	Laying type	99
+K104-5	Cloaca_swab	F5	C2	T5	LB_Plus	Laying type	99
+K105-1	Cloaca_swab	F13	C3	T4	LB_Plus	Laying type	98
+K105-2	Cloaca_swab	F13	C3	T4	LB_Plus	Laying type	98
+K105-3	Cloaca_swab	F13	C3	T4	LB_Plus	Laying type	98
+K105-4	Cloaca_swab	F13	C3	T4	LB_Plus	Laying type	98
+K105-5	Cloaca_swab	F13	C3	T4	LB_Plus	Laying type	98
+K106-1	Cloaca_swab	F9	C1	T3	OETZ_CC	Dual-purpose	26
+K106-2	Cloaca_swab	F9	C1	T3	OETZ_CC	Dual-purpose	26
+K106-3	Cloaca_swab	F9	C1	T3	OETZ_CC	Dual-purpose	26
+K106-4	Cloaca_swab	F9	C1	T3	OETZ_CC	Dual-purpose	26
+K106-5	Cloaca_swab	F9	C1	T3	OETZ_CC	Dual-purpose	26
+K109-1	Cloaca_swab	F10	C4	T2	Hubbard_JA757/CY57	Broiler	10
+K109-2	Cloaca_swab	F10	C4	T2	Hubbard_JA757/CY57	Broiler	10
+K109-3	Cloaca_swab	F10	C4	T2	Hubbard_JA757/CY57	Broiler	10
+K109-4	Cloaca_swab	F10	C4	T2	Hubbard_JA757/CY57	Broiler	10
+K109-5	Cloaca_swab	F10	C4	T2	Hubbard_JA757/CY57	Broiler	10
+K110-1	Cloaca_swab	F4	C3	T2	OETZ_CC	Dual-purpose	15
+K110-2	Cloaca_swab	F4	C3	T2	OETZ_CC	Dual-purpose	15
+K110-3	Cloaca_swab	F4	C3	T2	OETZ_CC	Dual-purpose	15
+K110-4	Cloaca_swab	F4	C3	T2	OETZ_CC	Dual-purpose	15
+K110-5	Cloaca_swab	F4	C3	T2	OETZ_CC	Dual-purpose	15
+K111-1	Cloaca_swab	F10	C4	T3	Hubbard_JA757/CY57	Broiler	32
+K111-2	Cloaca_swab	F10	C4	T3	Hubbard_JA757/CY57	Broiler	32
+K111-3	Cloaca_swab	F10	C4	T3	Hubbard_JA757/CY57	Broiler	32
+K111-4	Cloaca_swab	F10	C4	T3	Hubbard_JA757/CY57	Broiler	32
+K111-5	Cloaca_swab	F10	C4	T3	Hubbard_JA757/CY57	Broiler	32
+K113-1	Cloaca_swab	F12	C3	T2	LB_Plus	Laying type	12
+K113-2	Cloaca_swab	F12	C3	T2	LB_Plus	Laying type	12
+K113-3	Cloaca_swab	F12	C3	T2	LB_Plus	Laying type	12
+K113-4	Cloaca_swab	F12	C3	T2	LB_Plus	Laying type	12
+K113-5	Cloaca_swab	F12	C3	T2	LB_Plus	Laying type	12
+K114-1	Cloaca_swab	F4	C3	T3	OETZ_CC	Dual-purpose	28
+K114-2	Cloaca_swab	F4	C3	T3	OETZ_CC	Dual-purpose	28
+K114-3	Cloaca_swab	F4	C3	T3	OETZ_CC	Dual-purpose	28
+K114-4	Cloaca_swab	F4	C3	T3	OETZ_CC	Dual-purpose	28
+K114-5	Cloaca_swab	F4	C3	T3	OETZ_CC	Dual-purpose	28
+K117-1	Cloaca_swab	F1	C3	T5	Hubbard_JA757	Broiler	100
+K117-2	Cloaca_swab	F1	C3	T5	Hubbard_JA757	Broiler	100
+K117-3	Cloaca_swab	F1	C3	T5	Hubbard_JA757	Broiler	100
+K117-4	Cloaca_swab	F1	C3	T5	Hubbard_JA757	Broiler	100
+K117-5	Cloaca_swab	F1	C3	T5	Hubbard_JA757	Broiler	100
+K62-1	Cloaca_swab	F6	C2	T3	OETZ_CC	Dual-purpose	32
+K62-2	Cloaca_swab	F6	C2	T3	OETZ_CC	Dual-purpose	32
+K62-3	Cloaca_swab	F6	C2	T3	OETZ_CC	Dual-purpose	32
+K62-4	Cloaca_swab	F6	C2	T3	OETZ_CC	Dual-purpose	32
+K62-5	Cloaca_swab	F6	C2	T3	OETZ_CC	Dual-purpose	32
+K64-1	Cloaca_swab	F2	C2	T2	Hubbard_JA757	Broiler	13
+K64-2	Cloaca_swab	F2	C2	T2	Hubbard_JA757	Broiler	13
+K64-3	Cloaca_swab	F2	C2	T2	Hubbard_JA757	Broiler	13
+K64-4	Cloaca_swab	F2	C2	T2	Hubbard_JA757	Broiler	13
+K64-5	Cloaca_swab	F2	C2	T2	Hubbard_JA757	Broiler	13
+K65-1	Cloaca_swab	F3	C2	T5	Hubbard_JA757	Broiler	79
+K65-2	Cloaca_swab	F3	C2	T5	Hubbard_JA757	Broiler	79
+K65-3	Cloaca_swab	F3	C2	T5	Hubbard_JA757	Broiler	79
+K65-4	Cloaca_swab	F3	C2	T5	Hubbard_JA757	Broiler	79
+K65-5	Cloaca_swab	F3	C2	T5	Hubbard_JA757	Broiler	79
+K66-1	Cloaca_swab	F1	C2	T5	Hubbard_JA757	Broiler	86
+K66-2	Cloaca_swab	F1	C2	T5	Hubbard_JA757	Broiler	86
+K66-3	Cloaca_swab	F1	C2	T5	Hubbard_JA757	Broiler	86
+K66-4	Cloaca_swab	F1	C2	T5	Hubbard_JA757	Broiler	86
+K66-5	Cloaca_swab	F1	C2	T5	Hubbard_JA757	Broiler	86
+K67-1	Cloaca_swab	F10	C3	T2	Hubbard_JA757	Broiler	10
+K67-2	Cloaca_swab	F10	C3	T2	Hubbard_JA757	Broiler	10
+K67-3	Cloaca_swab	F10	C3	T2	Hubbard_JA757	Broiler	10
+K67-4	Cloaca_swab	F10	C3	T2	Hubbard_JA757	Broiler	10
+K67-5	Cloaca_swab	F10	C3	T2	Hubbard_JA757	Broiler	10
+K68-1	Cloaca_swab	F2	C2	T3	Hubbard_JA757	Broiler	25
+K68-2	Cloaca_swab	F2	C2	T3	Hubbard_JA757	Broiler	25
+K68-3	Cloaca_swab	F2	C2	T3	Hubbard_JA757	Broiler	25
+K68-4	Cloaca_swab	F2	C2	T3	Hubbard_JA757	Broiler	25
+K68-5	Cloaca_swab	F2	C2	T3	Hubbard_JA757	Broiler	25
+K71-1	Cloaca_swab	F2	C2	T4	Hubbard_JA757	Broiler	47
+K71-2	Cloaca_swab	F2	C2	T4	Hubbard_JA757	Broiler	47
+K71-3	Cloaca_swab	F2	C2	T4	Hubbard_JA757	Broiler	47
+K71-4	Cloaca_swab	F2	C2	T4	Hubbard_JA757	Broiler	47
+K71-5	Cloaca_swab	F2	C2	T4	Hubbard_JA757	Broiler	47
+K72-1	Cloaca_swab	F13	C3	T2	LB_Plus	Laying type	15
+K72-2	Cloaca_swab	F13	C3	T2	LB_Plus	Laying type	15
+K72-3	Cloaca_swab	F13	C3	T2	LB_Plus	Laying type	15
+K72-4	Cloaca_swab	F13	C3	T2	LB_Plus	Laying type	15
+K72-5	Cloaca_swab	F13	C3	T2	LB_Plus	Laying type	15
+K73-1	Cloaca_swab	F3	C3	T2	Hubbard_JA757	Broiler	10
+K73-2	Cloaca_swab	F3	C3	T2	Hubbard_JA757	Broiler	10
+K73-3	Cloaca_swab	F3	C3	T2	Hubbard_JA757	Broiler	10
+K73-4	Cloaca_swab	F3	C3	T2	Hubbard_JA757	Broiler	10
+K73-5	Cloaca_swab	F3	C3	T2	Hubbard_JA757	Broiler	10
+K74-1	Cloaca_swab	F11	C2	T4	LB_Plus	Laying type	84
+K74-2	Cloaca_swab	F11	C2	T4	LB_Plus	Laying type	84
+K74-3	Cloaca_swab	F11	C2	T4	LB_Plus	Laying type	84
+K74-4	Cloaca_swab	F11	C2	T4	LB_Plus	Laying type	84
+K74-5	Cloaca_swab	F11	C2	T4	LB_Plus	Laying type	84
+K75-1	Cloaca_swab	F10	C3	T3	Hubbard_JA757	Broiler	31
+K75-2	Cloaca_swab	F10	C3	T3	Hubbard_JA757	Broiler	31
+K75-3	Cloaca_swab	F10	C3	T3	Hubbard_JA757	Broiler	31
+K75-4	Cloaca_swab	F10	C3	T3	Hubbard_JA757	Broiler	31
+K75-5	Cloaca_swab	F10	C3	T3	Hubbard_JA757	Broiler	31
+K76-1	Cloaca_swab	F6	C2	T4	OETZ_CC	Dual-purpose	87
+K76-2	Cloaca_swab	F6	C2	T4	OETZ_CC	Dual-purpose	87
+K76-3	Cloaca_swab	F6	C2	T4	OETZ_CC	Dual-purpose	87
+K76-4	Cloaca_swab	F6	C2	T4	OETZ_CC	Dual-purpose	87
+K76-5	Cloaca_swab	F6	C2	T4	OETZ_CC	Dual-purpose	87
+K77-1	Cloaca_swab	F13	C2	T5	LB_Plus	Laying type	92
+K77-2	Cloaca_swab	F13	C2	T5	LB_Plus	Laying type	92
+K77-3	Cloaca_swab	F13	C2	T5	LB_Plus	Laying type	92
+K77-4	Cloaca_swab	F13	C2	T5	LB_Plus	Laying type	92
+K77-5	Cloaca_swab	F13	C2	T5	LB_Plus	Laying type	92
+K78-1	Cloaca_swab	F5	C2	T2	LB_Plus	Laying type	14
+K78-2	Cloaca_swab	F5	C2	T2	LB_Plus	Laying type	14
+K78-3	Cloaca_swab	F5	C2	T2	LB_Plus	Laying type	14
+K78-4	Cloaca_swab	F5	C2	T2	LB_Plus	Laying type	14
+K78-5	Cloaca_swab	F5	C2	T2	LB_Plus	Laying type	14
+K79-1	Cloaca_swab	F13	C2	T4	LB_Plus	Laying type	78
+K79-2	Cloaca_swab	F13	C2	T4	LB_Plus	Laying type	78
+K79-3	Cloaca_swab	F13	C2	T4	LB_Plus	Laying type	78
+K79-4	Cloaca_swab	F13	C2	T4	LB_Plus	Laying type	78
+K79-5	Cloaca_swab	F13	C2	T4	LB_Plus	Laying type	78
+K80-1	Cloaca_swab	F2	C2	T5	Hubbard_JA757	Broiler	62
+K80-2	Cloaca_swab	F2	C2	T5	Hubbard_JA757	Broiler	62
+K80-3	Cloaca_swab	F2	C2	T5	Hubbard_JA757	Broiler	62
+K80-4	Cloaca_swab	F2	C2	T5	Hubbard_JA757	Broiler	62
+K80-5	Cloaca_swab	F2	C2	T5	Hubbard_JA757	Broiler	62
+K81-1	Cloaca_swab	F11	C2	T5	LB_Plus	Laying type	118
+K81-2	Cloaca_swab	F11	C2	T5	LB_Plus	Laying type	118
+K81-3	Cloaca_swab	F11	C2	T5	LB_Plus	Laying type	118
+K81-4	Cloaca_swab	F11	C2	T5	LB_Plus	Laying type	118
+K81-5	Cloaca_swab	F11	C2	T5	LB_Plus	Laying type	118
+K83-1	Cloaca_swab	F3	C3	T3	Hubbard_JA757	Broiler	35
+K83-2	Cloaca_swab	F3	C3	T3	Hubbard_JA757	Broiler	35
+K83-3	Cloaca_swab	F3	C3	T3	Hubbard_JA757	Broiler	35
+K83-4	Cloaca_swab	F3	C3	T3	Hubbard_JA757	Broiler	35
+K83-5	Cloaca_swab	F3	C3	T3	Hubbard_JA757	Broiler	35
+K85-1	Cloaca_swab	F3	C3	T4	Hubbard_JA757	Broiler	57
+K85-2	Cloaca_swab	F3	C3	T4	Hubbard_JA757	Broiler	57
+K85-3	Cloaca_swab	F3	C3	T4	Hubbard_JA757	Broiler	57
+K85-4	Cloaca_swab	F3	C3	T4	Hubbard_JA757	Broiler	57
+K85-5	Cloaca_swab	F3	C3	T4	Hubbard_JA757	Broiler	57
+K87-1	Cloaca_swab	F4	C2	T5	OETZ_CC	Dual-purpose	126
+K87-2	Cloaca_swab	F4	C2	T5	OETZ_CC	Dual-purpose	126
+K87-3	Cloaca_swab	F4	C2	T5	OETZ_CC	Dual-purpose	126
+K87-4	Cloaca_swab	F4	C2	T5	OETZ_CC	Dual-purpose	126
+K87-5	Cloaca_swab	F4	C2	T5	OETZ_CC	Dual-purpose	126
+K88-1	Cloaca_swab	F12	C2	T3	LB_Plus	Laying type	34
+K88-2	Cloaca_swab	F12	C2	T3	LB_Plus	Laying type	34
+K88-3	Cloaca_swab	F12	C2	T3	LB_Plus	Laying type	34
+K88-4	Cloaca_swab	F12	C2	T3	LB_Plus	Laying type	34
+K88-5	Cloaca_swab	F12	C2	T3	LB_Plus	Laying type	34
+K89-1	Cloaca_swab	F1	C3	T2	Hubbard_JA757	Broiler	10
+K89-2	Cloaca_swab	F1	C3	T2	Hubbard_JA757	Broiler	10
+K89-3	Cloaca_swab	F1	C3	T2	Hubbard_JA757	Broiler	10
+K89-4	Cloaca_swab	F1	C3	T2	Hubbard_JA757	Broiler	10
+K89-5	Cloaca_swab	F1	C3	T2	Hubbard_JA757	Broiler	10
+K90-1	Cloaca_swab	F13	C3	T3	LB_Plus	Laying type	29
+K90-2	Cloaca_swab	F13	C3	T3	LB_Plus	Laying type	29
+K90-3	Cloaca_swab	F13	C3	T3	LB_Plus	Laying type	29
+K90-4	Cloaca_swab	F13	C3	T3	LB_Plus	Laying type	29
+K90-5	Cloaca_swab	F13	C3	T3	LB_Plus	Laying type	29
+K91-1	Cloaca_swab	F5	C2	T3	LB_Plus	Laying type	33
+K91-2	Cloaca_swab	F5	C2	T3	LB_Plus	Laying type	33
+K91-3	Cloaca_swab	F5	C2	T3	LB_Plus	Laying type	33
+K91-4	Cloaca_swab	F5	C2	T3	LB_Plus	Laying type	33
+K91-5	Cloaca_swab	F5	C2	T3	LB_Plus	Laying type	33
+K93-1	Cloaca_swab	F9	C1	T2	OETZ_CC	Dual-purpose	12
+K93-2	Cloaca_swab	F9	C1	T2	OETZ_CC	Dual-purpose	12
+K93-3	Cloaca_swab	F9	C1	T2	OETZ_CC	Dual-purpose	12
+K93-4	Cloaca_swab	F9	C1	T2	OETZ_CC	Dual-purpose	12
+K93-5	Cloaca_swab	F9	C1	T2	OETZ_CC	Dual-purpose	12
+K95-1	Cloaca_swab	F1	C3	T3	Hubbard_JA757	Broiler	30
+K95-2	Cloaca_swab	F1	C3	T3	Hubbard_JA757	Broiler	30
+K95-3	Cloaca_swab	F1	C3	T3	Hubbard_JA757	Broiler	30
+K95-4	Cloaca_swab	F1	C3	T3	Hubbard_JA757	Broiler	30
+K95-5	Cloaca_swab	F1	C3	T3	Hubbard_JA757	Broiler	30
+K96-1	Cloaca_swab	F12	C2	T4	LB_Plus	Laying type	55
+K96-2	Cloaca_swab	F12	C2	T4	LB_Plus	Laying type	55
+K96-3	Cloaca_swab	F12	C2	T4	LB_Plus	Laying type	55
+K96-4	Cloaca_swab	F12	C2	T4	LB_Plus	Laying type	55
+K96-5	Cloaca_swab	F12	C2	T4	LB_Plus	Laying type	55
+K97-1	Cloaca_swab	F10	C3	T4	Hubbard_JA757	Broiler	64
+K97-2	Cloaca_swab	F10	C3	T4	Hubbard_JA757	Broiler	64
+K97-3	Cloaca_swab	F10	C3	T4	Hubbard_JA757	Broiler	64
+K97-4	Cloaca_swab	F10	C3	T4	Hubbard_JA757	Broiler	64
+K97-5	Cloaca_swab	F10	C3	T4	Hubbard_JA757	Broiler	64
+K98-1	Cloaca_swab	F6	C2	T5	OETZ_CC	Dual-purpose	115
+K98-2	Cloaca_swab	F6	C2	T5	OETZ_CC	Dual-purpose	115
+K98-3	Cloaca_swab	F6	C2	T5	OETZ_CC	Dual-purpose	115
+K98-4	Cloaca_swab	F6	C2	T5	OETZ_CC	Dual-purpose	115
+K98-5	Cloaca_swab	F6	C2	T5	OETZ_CC	Dual-purpose	115
+K99-1	Cloaca_swab	F10	C3	T5	Hubbard_JA757	Broiler	80
+K99-2	Cloaca_swab	F10	C3	T5	Hubbard_JA757	Broiler	80
+K99-3	Cloaca_swab	F10	C3	T5	Hubbard_JA757	Broiler	80
+K99-4	Cloaca_swab	F10	C3	T5	Hubbard_JA757	Broiler	80
+K99-5	Cloaca_swab	F10	C3	T5	Hubbard_JA757	Broiler	80
+K999-1	Cloaca_swab	F12	C2	T2	LB_Plus	Laying type	14
+K999-2	Cloaca_swab	F12	C2	T2	LB_Plus	Laying type	14
+K999-3	Cloaca_swab	F12	C2	T2	LB_Plus	Laying type	14
+K999-4	Cloaca_swab	F12	C2	T2	LB_Plus	Laying type	14
+K999-5	Cloaca_swab	F12	C2	T2	LB_Plus	Laying type	14
+M42	Meconium	F12	C2	T1	LB_Plus	Laying type	1
+M44	Meconium	F10	C3	T1	Hubbard_JA757	Broiler	1
+M46	Meconium	F3	C3	T1	Hubbard_JA757	Broiler	1
+M50	Meconium	F5	C2	T1	LB_Plus	Laying type	1
+M52	Meconium	F13	C3	T1	LB_Plus	Laying type	1
+M56	Meconium	F1	C3	T1	Hubbard_JA757	Broiler	1
+M58	Meconium	F9	C1	T1	OETZ_CC	Dual-purpose	1
+K118-1	Cloaca_swab	F12	C3	T3	LB_Plus	Laying type	30
+K118-2	Cloaca_swab	F12	C3	T3	LB_Plus	Laying type	30
+K118-3	Cloaca_swab	F12	C3	T3	LB_Plus	Laying type	30
+K118-4	Cloaca_swab	F12	C3	T3	LB_Plus	Laying type	30
+K118-5	Cloaca_swab	F12	C3	T3	LB_Plus	Laying type	30
+K119-1	Cloaca_swab	F9	C2	T2	OETZ_CC	Dual-purpose	12
+K119-2	Cloaca_swab	F9	C2	T2	OETZ_CC	Dual-purpose	12
+K119-3	Cloaca_swab	F9	C2	T2	OETZ_CC	Dual-purpose	12
+K119-4	Cloaca_swab	F9	C2	T2	OETZ_CC	Dual-purpose	12
+K119-5	Cloaca_swab	F9	C2	T2	OETZ_CC	Dual-purpose	12
+K120-1	Cloaca_swab	F13	C3	T5	LB_Plus	Laying type	119
+K120-2	Cloaca_swab	F13	C3	T5	LB_Plus	Laying type	119
+K120-3	Cloaca_swab	F13	C3	T5	LB_Plus	Laying type	119
+K120-4	Cloaca_swab	F13	C3	T5	LB_Plus	Laying type	119
+K120-5	Cloaca_swab	F13	C3	T5	LB_Plus	Laying type	119
+K122-1	Cloaca_swab	F3	C4	T2	Hubbard_JA757	Broiler	15
+K122-2	Cloaca_swab	F3	C4	T2	Hubbard_JA757	Broiler	15
+K122-3	Cloaca_swab	F3	C4	T2	Hubbard_JA757	Broiler	15
+K122-4	Cloaca_swab	F3	C4	T2	Hubbard_JA757	Broiler	15
+K122-5	Cloaca_swab	F3	C4	T2	Hubbard_JA757	Broiler	15
+K124-1	Cloaca_swab	F9	C1	T4	OETZ_CC	Dual-purpose	103
+K124-2	Cloaca_swab	F9	C1	T4	OETZ_CC	Dual-purpose	103
+K124-3	Cloaca_swab	F9	C1	T4	OETZ_CC	Dual-purpose	103
+K124-4	Cloaca_swab	F9	C1	T4	OETZ_CC	Dual-purpose	103
+K124-5	Cloaca_swab	F9	C1	T4	OETZ_CC	Dual-purpose	103
+K125-1	Cloaca_swab	F10	C4	T4	Hubbard_JA757/CY57	Broiler	67
+K125-2	Cloaca_swab	F10	C4	T4	Hubbard_JA757/CY57	Broiler	67
+K125-3	Cloaca_swab	F10	C4	T4	Hubbard_JA757/CY57	Broiler	67
+K125-4	Cloaca_swab	F10	C4	T4	Hubbard_JA757/CY57	Broiler	67
+K125-5	Cloaca_swab	F10	C4	T4	Hubbard_JA757/CY57	Broiler	67
+K126-1	Cloaca_swab	F12	C3	T4	LB_Plus	Laying type	55
+K126-2	Cloaca_swab	F12	C3	T4	LB_Plus	Laying type	55
+K126-3	Cloaca_swab	F12	C3	T4	LB_Plus	Laying type	55
+K126-4	Cloaca_swab	F12	C3	T4	LB_Plus	Laying type	55
+K126-5	Cloaca_swab	F12	C3	T4	LB_Plus	Laying type	55
+K127-1	Cloaca_swab	F10	C4	T5	Hubbard_JA757/CY57	Broiler	82
+K127-2	Cloaca_swab	F10	C4	T5	Hubbard_JA757/CY57	Broiler	82
+K127-3	Cloaca_swab	F10	C4	T5	Hubbard_JA757/CY57	Broiler	82
+K127-4	Cloaca_swab	F10	C4	T5	Hubbard_JA757/CY57	Broiler	82
+K127-5	Cloaca_swab	F10	C4	T5	Hubbard_JA757/CY57	Broiler	82
+K128-1	Cloaca_swab	F4	C3	T4	OETZ_CC	Dual-purpose	89
+K128-2	Cloaca_swab	F4	C3	T4	OETZ_CC	Dual-purpose	89
+K128-3	Cloaca_swab	F4	C3	T4	OETZ_CC	Dual-purpose	89
+K128-4	Cloaca_swab	F4	C3	T4	OETZ_CC	Dual-purpose	89
+K128-5	Cloaca_swab	F4	C3	T4	OETZ_CC	Dual-purpose	89
+K129-1	Cloaca_swab	F9	C1	T5	OETZ_CC	Dual-purpose	133
+K129-2	Cloaca_swab	F9	C1	T5	OETZ_CC	Dual-purpose	133
+K129-3	Cloaca_swab	F9	C1	T5	OETZ_CC	Dual-purpose	133
+K129-4	Cloaca_swab	F9	C1	T5	OETZ_CC	Dual-purpose	133
+K129-5	Cloaca_swab	F9	C1	T5	OETZ_CC	Dual-purpose	133
+K130-1	Cloaca_swab	F3	C4	T3	Hubbard_JA757	Broiler	31
+K130-2	Cloaca_swab	F3	C4	T3	Hubbard_JA757	Broiler	31
+K130-3	Cloaca_swab	F3	C4	T3	Hubbard_JA757	Broiler	31
+K130-4	Cloaca_swab	F3	C4	T3	Hubbard_JA757	Broiler	31
+K130-5	Cloaca_swab	F3	C4	T3	Hubbard_JA757	Broiler	31
+K131-1	Cloaca_swab	F9	C2	T3	OETZ_CC	Dual-purpose	29
+K131-2	Cloaca_swab	F9	C2	T3	OETZ_CC	Dual-purpose	29
+K131-3	Cloaca_swab	F9	C2	T3	OETZ_CC	Dual-purpose	29
+K131-4	Cloaca_swab	F9	C2	T3	OETZ_CC	Dual-purpose	29
+K131-5	Cloaca_swab	F9	C2	T3	OETZ_CC	Dual-purpose	29
+K135-1	Cloaca_swab	F13	C4	T2	LB_Plus	Laying type	12
+K135-2	Cloaca_swab	F13	C4	T2	LB_Plus	Laying type	12
+K135-3	Cloaca_swab	F13	C4	T2	LB_Plus	Laying type	12
+K135-4	Cloaca_swab	F13	C4	T2	LB_Plus	Laying type	12
+K135-5	Cloaca_swab	F13	C4	T2	LB_Plus	Laying type	12
+K136-1	Cloaca_swab	F9	C3	T2	OETZ_CC	Dual-purpose	14
+K136-2	Cloaca_swab	F9	C3	T2	OETZ_CC	Dual-purpose	14
+K136-3	Cloaca_swab	F9	C3	T2	OETZ_CC	Dual-purpose	14
+K136-4	Cloaca_swab	F9	C3	T2	OETZ_CC	Dual-purpose	14
+K136-5	Cloaca_swab	F9	C3	T2	OETZ_CC	Dual-purpose	14
+K139-1	Cloaca_swab	F13	C4	T3	LB_Plus	Laying type	34
+K139-2	Cloaca_swab	F13	C4	T3	LB_Plus	Laying type	34
+K139-3	Cloaca_swab	F13	C4	T3	LB_Plus	Laying type	34
+K139-4	Cloaca_swab	F13	C4	T3	LB_Plus	Laying type	34
+K139-5	Cloaca_swab	F13	C4	T3	LB_Plus	Laying type	34
+K140-1	Cloaca_swab	F9	C3	T3	OETZ_CC	Dual-purpose	34
+K140-2	Cloaca_swab	F9	C3	T3	OETZ_CC	Dual-purpose	34
+K140-3	Cloaca_swab	F9	C3	T3	OETZ_CC	Dual-purpose	34
+K140-4	Cloaca_swab	F9	C3	T3	OETZ_CC	Dual-purpose	34
+K140-5	Cloaca_swab	F9	C3	T3	OETZ_CC	Dual-purpose	34
+K142-1	Cloaca_swab	F3	C4	T4	Hubbard_JA757	Broiler	59
+K142-2	Cloaca_swab	F3	C4	T4	Hubbard_JA757	Broiler	59
+K142-3	Cloaca_swab	F3	C4	T4	Hubbard_JA757	Broiler	59
+K142-4	Cloaca_swab	F3	C4	T4	Hubbard_JA757	Broiler	59
+K142-5	Cloaca_swab	F3	C4	T4	Hubbard_JA757	Broiler	59
+K144-1	Cloaca_swab	F12	C3	T5	LB_Plus	Laying type	92
+K144-2	Cloaca_swab	F12	C3	T5	LB_Plus	Laying type	92
+K144-3	Cloaca_swab	F12	C3	T5	LB_Plus	Laying type	92
+K144-4	Cloaca_swab	F12	C3	T5	LB_Plus	Laying type	92
+K144-5	Cloaca_swab	F12	C3	T5	LB_Plus	Laying type	92
+K145-1	Cloaca_swab	F4	C3	T5	OETZ_CC	Dual-purpose	118
+K145-2	Cloaca_swab	F4	C3	T5	OETZ_CC	Dual-purpose	118
+K145-3	Cloaca_swab	F4	C3	T5	OETZ_CC	Dual-purpose	118
+K145-4	Cloaca_swab	F4	C3	T5	OETZ_CC	Dual-purpose	118
+K145-5	Cloaca_swab	F4	C3	T5	OETZ_CC	Dual-purpose	118
+K146-1	Cloaca_swab	F3	C4	T5	Hubbard_JA757	Broiler	95
+K146-2	Cloaca_swab	F3	C4	T5	Hubbard_JA757	Broiler	95
+K146-3	Cloaca_swab	F3	C4	T5	Hubbard_JA757	Broiler	95
+K146-4	Cloaca_swab	F3	C4	T5	Hubbard_JA757	Broiler	95
+K146-5	Cloaca_swab	F3	C4	T5	Hubbard_JA757	Broiler	95
+K147-1	Cloaca_swab	F9	C2	T4	OETZ_CC	Dual-purpose	97
+K147-2	Cloaca_swab	F9	C2	T4	OETZ_CC	Dual-purpose	97
+K147-3	Cloaca_swab	F9	C2	T4	OETZ_CC	Dual-purpose	97
+K147-4	Cloaca_swab	F9	C2	T4	OETZ_CC	Dual-purpose	97
+K147-5	Cloaca_swab	F9	C2	T4	OETZ_CC	Dual-purpose	97
+K148-1	Cloaca_swab	F13	C4	T4	LB_Plus	Laying type	78
+K148-2	Cloaca_swab	F13	C4	T4	LB_Plus	Laying type	78
+K148-3	Cloaca_swab	F13	C4	T4	LB_Plus	Laying type	78
+K148-4	Cloaca_swab	F13	C4	T4	LB_Plus	Laying type	78
+K148-5	Cloaca_swab	F13	C4	T4	LB_Plus	Laying type	78
+K149-1	Cloaca_swab	F9	C3	T4	OETZ_CC	Dual-purpose	78
+K149-2	Cloaca_swab	F9	C3	T4	OETZ_CC	Dual-purpose	78
+K149-3	Cloaca_swab	F9	C3	T4	OETZ_CC	Dual-purpose	78
+K149-4	Cloaca_swab	F9	C3	T4	OETZ_CC	Dual-purpose	78
+K149-5	Cloaca_swab	F9	C3	T4	OETZ_CC	Dual-purpose	78
+K151-1	Cloaca_swab	F13	C4	T5	LB_Plus	Laying type	105
+K151-2	Cloaca_swab	F13	C4	T5	LB_Plus	Laying type	105
+K151-3	Cloaca_swab	F13	C4	T5	LB_Plus	Laying type	105
+K151-4	Cloaca_swab	F13	C4	T5	LB_Plus	Laying type	105
+K151-5	Cloaca_swab	F13	C4	T5	LB_Plus	Laying type	105
+K152-1	Cloaca_swab	F1	C4	T4	Hubbard_JA757	Broiler	68
+K152-2	Cloaca_swab	F1	C4	T4	Hubbard_JA757	Broiler	68
+K152-3	Cloaca_swab	F1	C4	T4	Hubbard_JA757	Broiler	68
+K152-4	Cloaca_swab	F1	C4	T4	Hubbard_JA757	Broiler	68
+K152-5	Cloaca_swab	F1	C4	T4	Hubbard_JA757	Broiler	68
+K153-1	Cloaca_swab	F9	C2	T5	OETZ_CC	Dual-purpose	132
+K153-2	Cloaca_swab	F9	C2	T5	OETZ_CC	Dual-purpose	132
+K153-3	Cloaca_swab	F9	C2	T5	OETZ_CC	Dual-purpose	132
+K153-4	Cloaca_swab	F9	C2	T5	OETZ_CC	Dual-purpose	132
+K153-5	Cloaca_swab	F9	C2	T5	OETZ_CC	Dual-purpose	132
+K154-1	Cloaca_swab	F1	C4	T2	Hubbard_JA757	Broiler	11
+K154-2	Cloaca_swab	F1	C4	T2	Hubbard_JA757	Broiler	11
+K154-3	Cloaca_swab	F1	C4	T2	Hubbard_JA757	Broiler	11
+K154-4	Cloaca_swab	F1	C4	T2	Hubbard_JA757	Broiler	11
+K154-5	Cloaca_swab	F1	C4	T2	Hubbard_JA757	Broiler	11
+K156-1	Cloaca_swab	F12	C4	T4	LB_Plus	Laying type	55
+K156-2	Cloaca_swab	F12	C4	T4	LB_Plus	Laying type	55
+K156-3	Cloaca_swab	F12	C4	T4	LB_Plus	Laying type	55
+K156-4	Cloaca_swab	F12	C4	T4	LB_Plus	Laying type	55
+K156-5	Cloaca_swab	F12	C4	T4	LB_Plus	Laying type	55
+K157-1	Cloaca_swab	F6	C5	T4	OETZ_CC	Dual-purpose	69
+K157-2	Cloaca_swab	F6	C5	T4	OETZ_CC	Dual-purpose	69
+K157-3	Cloaca_swab	F6	C5	T4	OETZ_CC	Dual-purpose	69
+K157-4	Cloaca_swab	F6	C5	T4	OETZ_CC	Dual-purpose	69
+K157-5	Cloaca_swab	F6	C5	T4	OETZ_CC	Dual-purpose	69
+K158-1	Cloaca_swab	F1	C4	T5	Hubbard_JA757	Broiler	85
+K158-2	Cloaca_swab	F1	C4	T5	Hubbard_JA757	Broiler	85
+K158-3	Cloaca_swab	F1	C4	T5	Hubbard_JA757	Broiler	85
+K158-4	Cloaca_swab	F1	C4	T5	Hubbard_JA757	Broiler	85
+K158-5	Cloaca_swab	F1	C4	T5	Hubbard_JA757	Broiler	85
+K160-1	Cloaca_swab	F12	C4	T5	LB_Plus	Laying type	70
+K160-2	Cloaca_swab	F12	C4	T5	LB_Plus	Laying type	70
+K160-3	Cloaca_swab	F12	C4	T5	LB_Plus	Laying type	70
+K160-4	Cloaca_swab	F12	C4	T5	LB_Plus	Laying type	70
+K160-5	Cloaca_swab	F12	C4	T5	LB_Plus	Laying type	70
+K161-1	Cloaca_swab	F9	C3	T5	OETZ_CC	Dual-purpose	138
+K161-2	Cloaca_swab	F9	C3	T5	OETZ_CC	Dual-purpose	138
+K161-3	Cloaca_swab	F9	C3	T5	OETZ_CC	Dual-purpose	138
+K161-4	Cloaca_swab	F9	C3	T5	OETZ_CC	Dual-purpose	138
+K161-5	Cloaca_swab	F9	C3	T5	OETZ_CC	Dual-purpose	138
+K163-1	Cloaca_swab	F4	C4	T2	OETZ_CC	Dual-purpose	11
+K163-2	Cloaca_swab	F4	C4	T2	OETZ_CC	Dual-purpose	11
+K163-3	Cloaca_swab	F4	C4	T2	OETZ_CC	Dual-purpose	11
+K163-4	Cloaca_swab	F4	C4	T2	OETZ_CC	Dual-purpose	11
+K163-5	Cloaca_swab	F4	C4	T2	OETZ_CC	Dual-purpose	11
+K164-1	Cloaca_swab	F9	C4	T4	OETZ_CC	Dual-purpose	55
+K164-2	Cloaca_swab	F9	C4	T4	OETZ_CC	Dual-purpose	55
+K164-3	Cloaca_swab	F9	C4	T4	OETZ_CC	Dual-purpose	55
+K164-4	Cloaca_swab	F9	C4	T4	OETZ_CC	Dual-purpose	55
+K164-5	Cloaca_swab	F9	C4	T4	OETZ_CC	Dual-purpose	55
+K167-1	Cloaca_swab	F6	C5	T2	OETZ_CC	Dual-purpose	11
+K167-2	Cloaca_swab	F6	C5	T2	OETZ_CC	Dual-purpose	11
+K167-3	Cloaca_swab	F6	C5	T2	OETZ_CC	Dual-purpose	11
+K167-4	Cloaca_swab	F6	C5	T2	OETZ_CC	Dual-purpose	11
+K167-5	Cloaca_swab	F6	C5	T2	OETZ_CC	Dual-purpose	11
+K168-1	Cloaca_swab	F1	C4	T3	Hubbard_JA757	Broiler	29
+K168-2	Cloaca_swab	F1	C4	T3	Hubbard_JA757	Broiler	29
+K168-3	Cloaca_swab	F1	C4	T3	Hubbard_JA757	Broiler	29
+K168-4	Cloaca_swab	F1	C4	T3	Hubbard_JA757	Broiler	29
+K168-5	Cloaca_swab	F1	C4	T3	Hubbard_JA757	Broiler	29
+K169-1	Cloaca_swab	F12	C4	T2	LB_Plus	Laying type	13
+K169-2	Cloaca_swab	F12	C4	T2	LB_Plus	Laying type	13
+K169-3	Cloaca_swab	F12	C4	T2	LB_Plus	Laying type	13
+K169-4	Cloaca_swab	F12	C4	T2	LB_Plus	Laying type	13
+K169-5	Cloaca_swab	F12	C4	T2	LB_Plus	Laying type	13
+K170-1	Cloaca_swab	F4	C4	T3	OETZ_CC	Dual-purpose	33
+K170-2	Cloaca_swab	F4	C4	T3	OETZ_CC	Dual-purpose	33
+K170-3	Cloaca_swab	F4	C4	T3	OETZ_CC	Dual-purpose	33
+K170-4	Cloaca_swab	F4	C4	T3	OETZ_CC	Dual-purpose	33
+K170-5	Cloaca_swab	F4	C4	T3	OETZ_CC	Dual-purpose	33
+K171-1	Cloaca_swab	F6	C5	T3	OETZ_CC	Dual-purpose	33
+K171-2	Cloaca_swab	F6	C5	T3	OETZ_CC	Dual-purpose	33
+K171-3	Cloaca_swab	F6	C5	T3	OETZ_CC	Dual-purpose	33
+K171-4	Cloaca_swab	F6	C5	T3	OETZ_CC	Dual-purpose	33
+K171-5	Cloaca_swab	F6	C5	T3	OETZ_CC	Dual-purpose	33
+K172-1	Cloaca_swab	F14	C1	T3	Dekalb White	Laying type	31
+K172-2	Cloaca_swab	F14	C1	T3	Dekalb White	Laying type	31
+K172-3	Cloaca_swab	F14	C1	T3	Dekalb White	Laying type	31
+K172-4	Cloaca_swab	F14	C1	T3	Dekalb White	Laying type	31
+K172-5	Cloaca_swab	F14	C1	T3	Dekalb White	Laying type	31
+K173-1	Cloaca_swab	F12	C4	T3	LB_Plus	Laying type	35
+K173-2	Cloaca_swab	F12	C4	T3	LB_Plus	Laying type	35
+K173-3	Cloaca_swab	F12	C4	T3	LB_Plus	Laying type	35
+K173-4	Cloaca_swab	F12	C4	T3	LB_Plus	Laying type	35
+K173-5	Cloaca_swab	F12	C4	T3	LB_Plus	Laying type	35
+K174-1	Cloaca_swab	F9	C4	T2	OETZ_CC	Dual-purpose	15
+K174-2	Cloaca_swab	F9	C4	T2	OETZ_CC	Dual-purpose	15
+K174-3	Cloaca_swab	F9	C4	T2	OETZ_CC	Dual-purpose	15
+K174-4	Cloaca_swab	F9	C4	T2	OETZ_CC	Dual-purpose	15
+K174-5	Cloaca_swab	F9	C4	T2	OETZ_CC	Dual-purpose	15
+M62	Meconium	F10	C4	T1	Hubbard_JA757/CY57	Broiler	1
+M64	Meconium	F4	C3	T1	OETZ_CC	Dual-purpose	1
+M68	Meconium	F12	C3	T1	LB_Plus	Laying type	1
+K176-1	Cloaca_swab	F9	C4	T3	OETZ_CC	Dual-purpose	29
+K176-2	Cloaca_swab	F9	C4	T3	OETZ_CC	Dual-purpose	29
+K176-3	Cloaca_swab	F9	C4	T3	OETZ_CC	Dual-purpose	29
+K176-4	Cloaca_swab	F9	C4	T3	OETZ_CC	Dual-purpose	29
+K176-5	Cloaca_swab	F9	C4	T3	OETZ_CC	Dual-purpose	29
+K178-1	Cloaca_swab	F14	C1	T2	Dekalb White	Laying type	9
+K178-2	Cloaca_swab	F14	C1	T2	Dekalb White	Laying type	9
+K178-3	Cloaca_swab	F14	C1	T2	Dekalb White	Laying type	9
+K178-4	Cloaca_swab	F14	C1	T2	Dekalb White	Laying type	9
+K178-5	Cloaca_swab	F14	C1	T2	Dekalb White	Laying type	9
+K182-1	Cloaca_swab	F4	C4	T4	OETZ_CC	Dual-purpose	88
+K182-2	Cloaca_swab	F4	C4	T4	OETZ_CC	Dual-purpose	88
+K182-3	Cloaca_swab	F4	C4	T4	OETZ_CC	Dual-purpose	88
+K182-4	Cloaca_swab	F4	C4	T4	OETZ_CC	Dual-purpose	88
+K182-5	Cloaca_swab	F4	C4	T4	OETZ_CC	Dual-purpose	88
+K186-1	Cloaca_swab	F6	C5	T5	OETZ_CC	Dual-purpose	116
+K186-2	Cloaca_swab	F6	C5	T5	OETZ_CC	Dual-purpose	116
+K186-3	Cloaca_swab	F6	C5	T5	OETZ_CC	Dual-purpose	116
+K186-4	Cloaca_swab	F6	C5	T5	OETZ_CC	Dual-purpose	116
+K186-5	Cloaca_swab	F6	C5	T5	OETZ_CC	Dual-purpose	116
+K187-1	Cloaca_swab	F4	C4	T5	OETZ_CC	Dual-purpose	119
+K187-2	Cloaca_swab	F4	C4	T5	OETZ_CC	Dual-purpose	119
+K187-3	Cloaca_swab	F4	C4	T5	OETZ_CC	Dual-purpose	119
+K187-4	Cloaca_swab	F4	C4	T5	OETZ_CC	Dual-purpose	119
+K187-5	Cloaca_swab	F4	C4	T5	OETZ_CC	Dual-purpose	119
+K190-1	Cloaca_swab	F14	C1	T4	Dekalb White	Laying type	63
+K190-2	Cloaca_swab	F14	C1	T4	Dekalb White	Laying type	63
+K190-3	Cloaca_swab	F14	C1	T4	Dekalb White	Laying type	63
+K190-4	Cloaca_swab	F14	C1	T4	Dekalb White	Laying type	63
+K190-5	Cloaca_swab	F14	C1	T4	Dekalb White	Laying type	63
+K192-1	Cloaca_swab	F9	C4	T5	OETZ_CC	Dual-purpose	125
+K192-2	Cloaca_swab	F9	C4	T5	OETZ_CC	Dual-purpose	125
+K192-3	Cloaca_swab	F9	C4	T5	OETZ_CC	Dual-purpose	125
+K192-4	Cloaca_swab	F9	C4	T5	OETZ_CC	Dual-purpose	125
+K192-5	Cloaca_swab	F9	C4	T5	OETZ_CC	Dual-purpose	125
+K193-1	Cloaca_swab	F14	C1	T5	Dekalb White	Laying type	100
+K193-2	Cloaca_swab	F14	C1	T5	Dekalb White	Laying type	100
+K193-3	Cloaca_swab	F14	C1	T5	Dekalb White	Laying type	100
+K193-4	Cloaca_swab	F14	C1	T5	Dekalb White	Laying type	100
+K193-5	Cloaca_swab	F14	C1	T5	Dekalb White	Laying type	100
+M70	Meconium	F3	C4	T1	Hubbard_JA757	Broiler	1
+M72	Meconium	F9	C2	T1	OETZ_CC	Dual-purpose	1
+M78	Meconium	F13	C4	T1	LB_Plus	Laying type	1
+M80	Meconium	F1	C4	T1	Hubbard_JA757	Broiler	1
+M82	Meconium	F9	C3	T1	OETZ_CC	Dual-purpose	1
+M86	Meconium	F4	C4	T1	OETZ_CC	Dual-purpose	1
+M88	Meconium	F6	C5	T1	OETZ_CC	Dual-purpose	1
+M92	Meconium	F12	C4	T1	LB_Plus	Laying type	1
+M94	Meconium	F9	C4	T1	OETZ_CC	Dual-purpose	1
+M98	Meconium	F14	C1	T1	Dekalb White	Laying type	3
