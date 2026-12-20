@@ -30,8 +30,8 @@ Metadata columns: `Farm` and `Cycle` (codes; flock = farm Ã— cycle), `Time` (T1â
 | `05_core_microbiome.R` | Figure 4, Tables S5 and S6 |
 | `06_maaslin3.R` | Figure 5 |
 
-Run the scripts from the repository root, e.g. `Rscript scripts/01_rarefaction.R`. Scripts 02 and 03 need the output of 01, which takes several hours. Results are written to `results/` and `figures/`. The analyses were run in R 4.5.1. Permutation-based p-values may differ slightly from the published tables.
+The analyses were run in R 4.5.1.
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Code: MIT (see `LICENSE`). Data: [CC BY 4.0].

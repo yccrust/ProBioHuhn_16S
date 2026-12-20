@@ -1,4 +1,4 @@
-# Core microbiome at ASV level (relative abundance >= 0.01%, prevalence >= 70%)
+# Core microbiome at ASV level (relative abundance > 0.01%, prevalence > 70%)
 # Output: Figure 4, Table S5, Table S6
 
 source("scripts/00_setup.R")
