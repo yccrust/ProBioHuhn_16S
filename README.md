@@ -34,4 +34,4 @@ The analyses were run in R 4.5.1.
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Data: [CC BY 4.0].
+Code: MIT (see `LICENSE`). Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
